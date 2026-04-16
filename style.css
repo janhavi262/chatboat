@@ -1,0 +1,56 @@
+body{
+font-family: Arial;
+background:#9dedd2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.chat-container{
+width:320px;
+background:white;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+overflow:hidden;
+}
+
+#chatbox{
+height:300px;
+padding:10px;
+overflow-y:auto;
+}
+
+.message{
+margin:5px 0;
+}
+
+.user{
+text-align:right;
+color:blue;
+}
+
+.bot{
+text-align:left;
+color:green;
+}
+
+.input-area{
+display:flex;
+border-top:1px solid #ddd;
+}
+
+input{
+flex:1;
+padding:10px;
+border:none;
+outline:none;
+}
+
+button{
+padding:10px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+}
